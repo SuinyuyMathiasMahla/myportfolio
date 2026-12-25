@@ -1,0 +1,90 @@
+{
+  "profile": {
+    "fullName": "Alex Mercer",
+    "headline": "Senior Full-Stack & Distributed Systems Engineer",
+    "bio": "I design and ship resilient platforms, from architecture to production. I specialize in React, Node.js, TypeScript and data-intensive systems that scale.",
+    "email": "alex@example.com",
+    "phone": "+1 (555) 010-2048",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=85",
+    "socials": [
+      { "id": "social-github", "label": "GitHub", "url": "https://github.com/" },
+      { "id": "social-linkedin", "label": "LinkedIn", "url": "https://linkedin.com/in/" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "smart-waste",
+      "name": "Smart Waste Collection System",
+      "category": "SaaS & Systems",
+      "role": "Full Stack",
+      "description": "Real-time waste collection routes with IoT sensor feeds, live dispatching and vehicle optimization.",
+      "problem": "Waste collection routes were planned manually with little visibility into container capacity.",
+      "solution": "Connected IoT sensors to a live operations dashboard with optimized routes and dispatch controls.",
+      "architecture": "React, Node.js, PostgreSQL, MQTT and AWS IoT",
+      "results": "Reduced unnecessary collection trips and improved dispatch visibility.",
+      "image": "",
+      "tags": ["TypeScript", "Node.js", "PostgreSQL"],
+      "liveUrl": "",
+      "repoUrl": "",
+      "published": true,
+      "subprojects": [
+        { "id": "waste-route-planner", "title": "Route Planner", "description": "Optimizes daily pickup routes from live fill-level and fleet data.", "image": "" },
+        { "id": "waste-iot-ingestion", "title": "IoT Ingestion Service", "description": "Processes sensor events and publishes updated container status.", "image": "" }
+      ]
+    },
+    {
+      "id": "edge-mesh",
+      "name": "Edge Mesh Control Plane",
+      "category": "Cloud Platform",
+      "role": "Platform",
+      "description": "Zero-touch cloud management for distributed edge devices with secure deployment and telemetry.",
+      "problem": "Managing software updates and health across remote devices was fragmented and error-prone.",
+      "solution": "Built a centralized control plane for secure rollout orchestration and fleet telemetry.",
+      "architecture": "TypeScript, AWS, container workloads, event-driven services",
+      "results": "Improved rollout consistency and gave operators a unified view of device health.",
+      "image": "",
+      "tags": ["AWS", "Docker", "TypeScript"],
+      "liveUrl": "",
+      "repoUrl": "",
+      "published": true,
+      "subprojects": []
+    },
+    {
+      "id": "postgres-visualizer",
+      "name": "Postgres Explain Visualizer",
+      "category": "Developer Tools",
+      "role": "Frontend",
+      "description": "Interactive execution-plan visualization for EXPLAIN ANALYZE results across PostgreSQL workloads.",
+      "problem": "Deep query plans can be difficult to scan and compare in raw text form.",
+      "solution": "Turned plan output into an interactive view that makes costly operations easier to spot.",
+      "architecture": "React, TypeScript and PostgreSQL EXPLAIN JSON",
+      "results": "Made query bottlenecks quicker to inspect during performance reviews.",
+      "image": "",
+      "tags": ["React", "PostgreSQL", "TypeScript"],
+      "liveUrl": "",
+      "repoUrl": "",
+      "published": true,
+      "subprojects": []
+    }
+  ],
+  "skills": [
+    { "id": "skill-typescript", "name": "TypeScript", "category": "Languages", "level": 95 },
+    { "id": "skill-react", "name": "React", "category": "Frontend", "level": 94 },
+    { "id": "skill-node", "name": "Node.js", "category": "Backend", "level": 92 },
+    { "id": "skill-postgres", "name": "PostgreSQL", "category": "Database", "level": 90 },
+    { "id": "skill-aws", "name": "AWS", "category": "Cloud", "level": 86 },
+    { "id": "skill-docker", "name": "Docker", "category": "DevOps", "level": 84 }
+  ],
+  "experiences": [
+    { "id": "experience-northstar", "role": "Principal Full-Stack Engineer", "company": "Northstar Telemetry", "period": "2024 — Present", "description": "Leading architecture for distributed data platforms used by global operations teams." },
+    { "id": "experience-veridian", "role": "Senior Software Engineer", "company": "Veridian Cloud Systems", "period": "2021 — 2024", "description": "Built automation pipelines, service platforms and resilient SaaS infrastructure." }
+  ],
+  "posts": [
+    { "id": "post-reliable-systems", "title": "Building reliable systems in production", "excerpt": "Architecture notes, engineering decisions and practical guides from the field.", "content": "", "published": true }
+  ],
+  "messages": [],
+  "aboutText": "I’m a software developer who enjoys turning complex ideas into useful, dependable products. I care about thoughtful architecture, clear communication and building technology that makes a meaningful difference.",
+  "cvSummary": "Full-stack software engineer with 7+ years building TypeScript, React, Node.js and PostgreSQL production systems.",
+  "cvTemplate": "professional"
+}
